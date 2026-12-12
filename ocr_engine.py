@@ -8,6 +8,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 import re
 import unicodedata
+import shutil
 
 from config import (
     BG_COLOR_TOLERANCE,
@@ -29,7 +30,6 @@ if os.name == "nt":
     if os.path.exists(win_tesseract):
         pytesseract.pytesseract.tesseract_cmd = win_tesseract
 else:
-    # Linux / Colab では PATH 上の tesseract（通常 /usr/bin/tesseract）を優先
     linux_tesseract = shutil.which("tesseract")
     if linux_tesseract:
         pytesseract.pytesseract.tesseract_cmd = linux_tesseract
