@@ -24,42 +24,42 @@
         "details": {
             "名前": {
                 "value": "セナ",
-                "confidence": 50,
+                "confidence": 50.0,
                 "low_confidence": true,
                 "crop_file": "f8_t0.13s_text_1_raw.png",
                 "processed_file": "f8_t0.13s_text_1_bg.png"
             },
             "ポジション": {
                 "value": "STRIKER",
-                "confidence": 95,
+                "confidence": 95.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_digits_2_raw.png",
                 "processed_file": "f8_t0.13s_digits_2_bg.png"
             },
             "星": {
                 "value": 5,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_count_3_raw.png",
                 "processed_file": "f8_t0.13s_count_3_bg.png"
             },
             "固有": {
                 "value": 2,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_count_4_raw.png",
                 "processed_file": "f8_t0.13s_count_4_bg.png"
             },
             "Lv": {
                 "value": "Lv.90",
-                "confidence": 87,
+                "confidence": 87.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_digits_Lv_raw.png",
                 "processed_file": "f8_t0.13s_digits_Lv_bg.png"
             },
             "EX": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_digits_EX_raw.png",
                 "processed_file": "f8_t0.13s_digits_EX_bg.png"
@@ -73,14 +73,14 @@
             },
             "PS": {
                 "value": "MAX",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_digits_PS_raw.png",
                 "processed_file": "f8_t0.13s_digits_PS_bg.png"
             },
             "SS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_digits_SS_raw.png",
                 "processed_file": "f8_t0.13s_digits_SS_bg.png"
@@ -115,28 +115,28 @@
             },
             "体力WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f8_t0.13s_digits_WB_raw.png",
                 "processed_file": "f8_t0.13s_digits_WB_bg.png"
             },
             "攻撃WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f8_t0.13s_digits_WB_raw.png",
                 "processed_file": "f8_t0.13s_digits_WB_bg.png"
             },
             "治癒WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f8_t0.13s_digits_WB_raw.png",
                 "processed_file": "f8_t0.13s_digits_WB_bg.png"
             },
             "絆": {
                 "value": "40",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f8_t0.13s_digits_17_raw.png",
                 "processed_file": "f8_t0.13s_digits_17_bg.png"
@@ -168,35 +168,35 @@
         "details": {
             "名前": {
                 "value": "ヒナ（ドレス）",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_text_1_raw.png",
                 "processed_file": "f22_t0.37s_text_1_bg.png"
             },
             "ポジション": {
                 "value": "STRIKER",
-                "confidence": 95,
+                "confidence": 95.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_digits_2_raw.png",
                 "processed_file": "f22_t0.37s_digits_2_bg.png"
             },
             "星": {
                 "value": 5,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_count_3_raw.png",
                 "processed_file": "f22_t0.37s_count_3_bg.png"
             },
             "固有": {
                 "value": 4,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_count_4_raw.png",
                 "processed_file": "f22_t0.37s_count_4_bg.png"
             },
             "Lv": {
                 "value": "Lv.90",
-                "confidence": 87,
+                "confidence": 87.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_digits_Lv_raw.png",
                 "processed_file": "f22_t0.37s_digits_Lv_bg.png"
@@ -217,14 +217,14 @@
             },
             "PS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_digits_PS_raw.png",
                 "processed_file": "f22_t0.37s_digits_PS_bg.png"
             },
             "SS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_digits_SS_raw.png",
                 "processed_file": "f22_t0.37s_digits_SS_bg.png"
@@ -259,28 +259,28 @@
             },
             "体力WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f22_t0.37s_digits_WB_raw.png",
                 "processed_file": "f22_t0.37s_digits_WB_bg.png"
             },
             "攻撃WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f22_t0.37s_digits_WB_raw.png",
                 "processed_file": "f22_t0.37s_digits_WB_bg.png"
             },
             "治癒WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f22_t0.37s_digits_WB_raw.png",
                 "processed_file": "f22_t0.37s_digits_WB_bg.png"
             },
             "絆": {
                 "value": "40",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f22_t0.37s_digits_17_raw.png",
                 "processed_file": "f22_t0.37s_digits_17_bg.png"
@@ -312,35 +312,35 @@
         "details": {
             "名前": {
                 "value": "セイア（水着）",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_text_1_raw.png",
                 "processed_file": "f150_t2.5s_text_1_bg.png"
             },
             "ポジション": {
                 "value": "STRIKER",
-                "confidence": 95,
+                "confidence": 95.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_digits_2_raw.png",
                 "processed_file": "f150_t2.5s_digits_2_bg.png"
             },
             "星": {
                 "value": 5,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_count_3_raw.png",
                 "processed_file": "f150_t2.5s_count_3_bg.png"
             },
             "固有": {
                 "value": 2,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_count_4_raw.png",
                 "processed_file": "f150_t2.5s_count_4_bg.png"
             },
             "Lv": {
                 "value": "Lv.90",
-                "confidence": 84,
+                "confidence": 84.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_digits_Lv_raw.png",
                 "processed_file": "f150_t2.5s_digits_Lv_bg.png"
@@ -361,14 +361,14 @@
             },
             "PS": {
                 "value": "MAX",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_digits_PS_raw.png",
                 "processed_file": "f150_t2.5s_digits_PS_bg.png"
             },
             "SS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_digits_SS_raw.png",
                 "processed_file": "f150_t2.5s_digits_SS_bg.png"
@@ -403,28 +403,28 @@
             },
             "体力WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f150_t2.5s_digits_WB_raw.png",
                 "processed_file": "f150_t2.5s_digits_WB_bg.png"
             },
             "攻撃WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f150_t2.5s_digits_WB_raw.png",
                 "processed_file": "f150_t2.5s_digits_WB_bg.png"
             },
             "治癒WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f150_t2.5s_digits_WB_raw.png",
                 "processed_file": "f150_t2.5s_digits_WB_bg.png"
             },
             "絆": {
                 "value": "39",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f150_t2.5s_digits_17_raw.png",
                 "processed_file": "f150_t2.5s_digits_17_bg.png"
@@ -456,35 +456,35 @@
         "details": {
             "名前": {
                 "value": "ネル（制服）",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_text_1_raw.png",
                 "processed_file": "f198_t3.3s_text_1_bg.png"
             },
             "ポジション": {
                 "value": "STRIKER",
-                "confidence": 95,
+                "confidence": 95.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_digits_2_raw.png",
                 "processed_file": "f198_t3.3s_digits_2_bg.png"
             },
             "星": {
                 "value": 5,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_count_3_raw.png",
                 "processed_file": "f198_t3.3s_count_3_bg.png"
             },
             "固有": {
                 "value": 4,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_count_4_raw.png",
                 "processed_file": "f198_t3.3s_count_4_bg.png"
             },
             "Lv": {
                 "value": "Lv.90",
-                "confidence": 87,
+                "confidence": 87.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_digits_Lv_raw.png",
                 "processed_file": "f198_t3.3s_digits_Lv_bg.png"
@@ -505,14 +505,14 @@
             },
             "PS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_digits_PS_raw.png",
                 "processed_file": "f198_t3.3s_digits_PS_bg.png"
             },
             "SS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_digits_SS_raw.png",
                 "processed_file": "f198_t3.3s_digits_SS_bg.png"
@@ -547,28 +547,28 @@
             },
             "体力WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f198_t3.3s_digits_WB_raw.png",
                 "processed_file": "f198_t3.3s_digits_WB_bg.png"
             },
             "攻撃WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f198_t3.3s_digits_WB_raw.png",
                 "processed_file": "f198_t3.3s_digits_WB_bg.png"
             },
             "治癒WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f198_t3.3s_digits_WB_raw.png",
                 "processed_file": "f198_t3.3s_digits_WB_bg.png"
             },
             "絆": {
                 "value": "39",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f198_t3.3s_digits_17_raw.png",
                 "processed_file": "f198_t3.3s_digits_17_bg.png"
@@ -600,35 +600,35 @@
         "details": {
             "名前": {
                 "value": "ヒマリ",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_text_1_raw.png",
                 "processed_file": "f238_t3.97s_text_1_bg.png"
             },
             "ポジション": {
                 "value": "SPECIAL",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_digits_2_raw.png",
                 "processed_file": "f238_t3.97s_digits_2_bg.png"
             },
             "星": {
                 "value": 5,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_count_3_raw.png",
                 "processed_file": "f238_t3.97s_count_3_bg.png"
             },
             "固有": {
                 "value": 2,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_count_4_raw.png",
                 "processed_file": "f238_t3.97s_count_4_bg.png"
             },
             "Lv": {
                 "value": "Lv.90",
-                "confidence": 84,
+                "confidence": 84.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_digits_Lv_raw.png",
                 "processed_file": "f238_t3.97s_digits_Lv_bg.png"
@@ -642,21 +642,21 @@
             },
             "NS": {
                 "value": "Lv.4",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_digits_NS_raw.png",
                 "processed_file": "f238_t3.97s_digits_NS_bg.png"
             },
             "PS": {
                 "value": "Lv.7",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_digits_PS_raw.png",
                 "processed_file": "f238_t3.97s_digits_PS_bg.png"
             },
             "SS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_digits_SS_raw.png",
                 "processed_file": "f238_t3.97s_digits_SS_bg.png"
@@ -691,28 +691,28 @@
             },
             "体力WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f238_t3.97s_digits_WB_raw.png",
                 "processed_file": "f238_t3.97s_digits_WB_bg.png"
             },
             "攻撃WB": {
                 "value": "Lv.15",
-                "confidence": 95,
+                "confidence": 95.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_digits_WB_raw.png",
                 "processed_file": "f238_t3.97s_digits_WB_bg.png"
             },
             "治癒WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f238_t3.97s_digits_WB_raw.png",
                 "processed_file": "f238_t3.97s_digits_WB_bg.png"
             },
             "絆": {
                 "value": "38",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f238_t3.97s_digits_17_raw.png",
                 "processed_file": "f238_t3.97s_digits_17_bg.png"
@@ -744,42 +744,42 @@
         "details": {
             "名前": {
                 "value": "シロコ（水着）",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_text_1_raw.png",
                 "processed_file": "f282_t4.7s_text_1_bg.png"
             },
             "ポジション": {
                 "value": "SPECIAL",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_digits_2_raw.png",
                 "processed_file": "f282_t4.7s_digits_2_bg.png"
             },
             "星": {
                 "value": 5,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_count_3_raw.png",
                 "processed_file": "f282_t4.7s_count_3_bg.png"
             },
             "固有": {
                 "value": 4,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_count_4_raw.png",
                 "processed_file": "f282_t4.7s_count_4_bg.png"
             },
             "Lv": {
                 "value": "Lv.90",
-                "confidence": 87,
+                "confidence": 87.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_digits_Lv_raw.png",
                 "processed_file": "f282_t4.7s_digits_Lv_bg.png"
             },
             "EX": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_digits_EX_raw.png",
                 "processed_file": "f282_t4.7s_digits_EX_bg.png"
@@ -793,14 +793,14 @@
             },
             "PS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_digits_PS_raw.png",
                 "processed_file": "f282_t4.7s_digits_PS_bg.png"
             },
             "SS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_digits_SS_raw.png",
                 "processed_file": "f282_t4.7s_digits_SS_bg.png"
@@ -835,28 +835,28 @@
             },
             "体力WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f282_t4.7s_digits_WB_raw.png",
                 "processed_file": "f282_t4.7s_digits_WB_bg.png"
             },
             "攻撃WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f282_t4.7s_digits_WB_raw.png",
                 "processed_file": "f282_t4.7s_digits_WB_bg.png"
             },
             "治癒WB": {
                 "value": "Lv.10",
-                "confidence": 95,
+                "confidence": 95.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_digits_WB_raw.png",
                 "processed_file": "f282_t4.7s_digits_WB_bg.png"
             },
             "絆": {
                 "value": "36",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f282_t4.7s_digits_17_raw.png",
                 "processed_file": "f282_t4.7s_digits_17_bg.png"
@@ -888,63 +888,63 @@
         "details": {
             "名前": {
                 "value": "カエデ",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_text_1_raw.png",
                 "processed_file": "f330_t5.5s_text_1_bg.png"
             },
             "ポジション": {
                 "value": "SPECIAL",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_2_raw.png",
                 "processed_file": "f330_t5.5s_digits_2_bg.png"
             },
             "星": {
                 "value": 5,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_count_3_raw.png",
                 "processed_file": "f330_t5.5s_count_3_bg.png"
             },
             "固有": {
                 "value": 3,
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_count_4_raw.png",
                 "processed_file": "f330_t5.5s_count_4_bg.png"
             },
             "Lv": {
                 "value": "Lv.90",
-                "confidence": 88,
+                "confidence": 88.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_Lv_raw.png",
                 "processed_file": "f330_t5.5s_digits_Lv_bg.png"
             },
             "EX": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_EX_raw.png",
                 "processed_file": "f330_t5.5s_digits_EX_bg.png"
             },
             "NS": {
                 "value": "Lv.4",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_NS_raw.png",
                 "processed_file": "f330_t5.5s_digits_NS_bg.png"
             },
             "PS": {
                 "value": "Lv.7",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_PS_raw.png",
                 "processed_file": "f330_t5.5s_digits_PS_bg.png"
             },
             "SS": {
                 "value": "MAX",
-                "confidence": 100,
+                "confidence": 100.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_SS_raw.png",
                 "processed_file": "f330_t5.5s_digits_SS_bg.png"
@@ -979,28 +979,28 @@
             },
             "体力WB": {
                 "value": "Lv.15",
-                "confidence": 95,
+                "confidence": 95.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_WB_raw.png",
                 "processed_file": "f330_t5.5s_digits_WB_bg.png"
             },
             "攻撃WB": {
                 "value": "",
-                "confidence": 0,
+                "confidence": 0.0,
                 "low_confidence": true,
                 "crop_file": "f330_t5.5s_digits_WB_raw.png",
                 "processed_file": "f330_t5.5s_digits_WB_bg.png"
             },
             "治癒WB": {
                 "value": "Lv.25",
-                "confidence": 80,
+                "confidence": 80.0,
                 "low_confidence": true,
                 "crop_file": "f330_t5.5s_digits_WB_raw.png",
                 "processed_file": "f330_t5.5s_digits_WB_bg.png"
             },
             "絆": {
                 "value": "35",
-                "confidence": 96,
+                "confidence": 96.0,
                 "low_confidence": false,
                 "crop_file": "f330_t5.5s_digits_17_raw.png",
                 "processed_file": "f330_t5.5s_digits_17_bg.png"

@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+import os
 
 import cv2
 import numpy as np
@@ -23,7 +24,15 @@ from config import (
 )
 
 # Windows環境でTesseractのパスが必要な場合は以下のコメントアウトを解除してください
-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+if os.name == "nt":
+    win_tesseract = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    if os.path.exists(win_tesseract):
+        pytesseract.pytesseract.tesseract_cmd = win_tesseract
+else:
+    # Linux / Colab では PATH 上の tesseract（通常 /usr/bin/tesseract）を優先
+    linux_tesseract = shutil.which("tesseract")
+    if linux_tesseract:
+        pytesseract.pytesseract.tesseract_cmd = linux_tesseract
 
 
 # =====================================================================
