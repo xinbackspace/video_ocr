@@ -1,0 +1,302 @@
+{
+  "name": "ブルアカ 16:9",
+  "source_width": 1280,
+  "source_height": 720,
+  "aspect_ratio": 1.777778,
+  "rois": [
+    {
+      "label": "名前",
+      "type": "text",
+      "color": "#ff3b30",
+      "x_pct": 5.7292,
+      "y_pct": 76.9907,
+      "w_pct": 14.4531,
+      "h_pct": 5.6019,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "99360632b8c3df8db664be5b05e00f94",
+        "filename": "student_list20261212.txt",
+        "candidate_count": 284
+      }
+    },
+    {
+      "label": "ポジション",
+      "type": "digits",
+      "color": "#ff3b30",
+      "x_pct": 27.0313,
+      "y_pct": 78.5648,
+      "w_pct": 4.8698,
+      "h_pct": 2.7778,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": null,
+        "filename": null,
+        "candidate_count": null
+      }
+    },
+    {
+      "label": "星",
+      "type": "count",
+      "color": "#0066cc",
+      "x_pct": 20.3125,
+      "y_pct": 78.0556,
+      "w_pct": 6.1458,
+      "h_pct": 3.7963,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": {
+        "icon_hash": "0ca5f4cdc1b54ad14568075a0a3778b4"
+      },
+      "template_config": null,
+      "candidate_config": null
+    },
+    {
+      "label": "固有",
+      "type": "count",
+      "color": "#0066cc",
+      "x_pct": 79.3813,
+      "y_pct": 70.89,
+      "w_pct": 5.875,
+      "h_pct": 3.2,
+      "bg_color": "#e6f1f5",
+      "frame_color": null,
+      "count_config": {
+        "icon_hash": "0ca5f4cdc1b54ad14568075a0a3778b4"
+      },
+      "template_config": null,
+      "candidate_config": null
+    },
+    {
+      "label": "Lv",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 2.2917,
+      "y_pct": 82.4074,
+      "w_pct": 4.4271,
+      "h_pct": 3.0556,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": null,
+        "filename": null,
+        "candidate_count": null
+      }
+    },
+    {
+      "label": "EX",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 54.5052,
+      "y_pct": 55.9259,
+      "w_pct": 4.5833,
+      "h_pct": 2.5463,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "d7a2a1c279116bfae81390c205c03fbc",
+        "filename": "level_list.txt",
+        "candidate_count": 10
+      }
+    },
+    {
+      "label": "NS",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 63.125,
+      "y_pct": 55.9722,
+      "w_pct": 4.375,
+      "h_pct": 3.0556,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "d7a2a1c279116bfae81390c205c03fbc",
+        "filename": "level_list.txt",
+        "candidate_count": 10
+      }
+    },
+    {
+      "label": "PS",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 70.6771,
+      "y_pct": 55.8333,
+      "w_pct": 5.4427,
+      "h_pct": 2.7778,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "d7a2a1c279116bfae81390c205c03fbc",
+        "filename": "level_list.txt",
+        "candidate_count": 10
+      }
+    },
+    {
+      "label": "SS",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 78.9583,
+      "y_pct": 56.0185,
+      "w_pct": 5.4427,
+      "h_pct": 2.7778,
+      "bg_color": null,
+      "frame_color": null,
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "d7a2a1c279116bfae81390c205c03fbc",
+        "filename": "level_list.txt",
+        "candidate_count": 10
+      }
+    },
+    {
+      "label": "装備1",
+      "type": "template",
+      "color": "#7950f2",
+      "x_pct": 52.6563,
+      "y_pct": 84.5833,
+      "w_pct": 3.6719,
+      "h_pct": 4.3056,
+      "bg_color": "#feffff",
+      "frame_color": null,
+      "count_config": null,
+      "template_config": {
+        "zip_hash": "4fa3403395f23d30dd7bafd14ef8a0a9"
+      },
+      "candidate_config": null
+    },
+    {
+      "label": "装備2",
+      "type": "template",
+      "color": "#7950f2",
+      "x_pct": 60,
+      "y_pct": 85.1389,
+      "w_pct": 3.8281,
+      "h_pct": 3.75,
+      "bg_color": "#feffff",
+      "frame_color": null,
+      "count_config": null,
+      "template_config": {
+        "zip_hash": "4fa3403395f23d30dd7bafd14ef8a0a9"
+      },
+      "candidate_config": null
+    },
+    {
+      "label": "装備3",
+      "type": "template",
+      "color": "#7950f2",
+      "x_pct": 67.0313,
+      "y_pct": 84.5833,
+      "w_pct": 4.0625,
+      "h_pct": 4.0278,
+      "bg_color": "#feffff",
+      "frame_color": null,
+      "count_config": null,
+      "template_config": {
+        "zip_hash": "4fa3403395f23d30dd7bafd14ef8a0a9"
+      },
+      "candidate_config": null
+    },
+    {
+      "label": "愛用品",
+      "type": "template",
+      "color": "#7950f2",
+      "x_pct": 74.3875,
+      "y_pct": 84.5833,
+      "w_pct": 4.0625,
+      "h_pct": 4.0278,
+      "bg_color": "#fdfcfc",
+      "frame_color": null,
+      "count_config": null,
+      "template_config": {
+        "zip_hash": "4fa3403395f23d30dd7bafd14ef8a0a9"
+      },
+      "candidate_config": null
+    },
+    {
+      "label": "体力WB",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 60.81,
+      "y_pct": 32.5,
+      "w_pct": 3.9063,
+      "h_pct": 3.04,
+      "bg_color": "#2d4c72",
+      "frame_color": "#ebf4f8",
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "a51285ab9e4d99207715450c149ccff0",
+        "filename": "wb_level.txt",
+        "candidate_count": 1
+      }
+    },
+    {
+      "label": "攻撃WB",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 78.0469,
+      "y_pct": 32.5,
+      "w_pct": 3.9063,
+      "h_pct": 3.04,
+      "bg_color": "#2d4c72",
+      "frame_color": "#ebf4f8",
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "a51285ab9e4d99207715450c149ccff0",
+        "filename": "wb_level.txt",
+        "candidate_count": 1
+      }
+    },
+    {
+      "label": "治癒WB",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 78.0469,
+      "y_pct": 37.2222,
+      "w_pct": 3.9063,
+      "h_pct": 3.04,
+      "bg_color": "#2d4c72",
+      "frame_color": "#ebf4f8",
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": "a51285ab9e4d99207715450c149ccff0",
+        "filename": "wb_level.txt",
+        "candidate_count": 1
+      }
+    },
+    {
+      "label": "絆",
+      "type": "digits",
+      "color": "#28a745",
+      "x_pct": 3.2031,
+      "y_pct": 77.2222,
+      "w_pct": 2.5781,
+      "h_pct": 4.7222,
+      "bg_color": "#f7d6e9",
+      "frame_color": "#124077",
+      "count_config": null,
+      "template_config": null,
+      "candidate_config": {
+        "candidates_hash": null,
+        "filename": null,
+        "candidate_count": null
+      }
+    }
+  ]
+}

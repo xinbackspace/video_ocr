@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>OCR & Count Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <button type="button" id="rightPanelToggleBtn" class="drawer-toggle-btn" aria-expanded="false" aria-controls="rightPanel">
+        ☰ パネル
+    </button>
+    <h2>動画・画像 OCR＆カウント解析システム</h2>
+
+    <!-- タブ切り替え（テスト画像 / 解析用動画） -->
+    <div class="media-tabs" role="tablist">
+        <button type="button" id="tabImageBtn" class="tab-btn active" role="tab">1. テスト画像</button>
+        <button type="button" id="tabVideoBtn" class="tab-btn" role="tab">2. 解析用動画</button>
+    </div>
+
+    <div id="imageTabPanel" class="tab-panel active">
+        <div class="media-box">
+            <strong>テスト画像（1枚で事前検証）</strong>
+            <input type="file" id="testImageFile" accept="image/*">
+        </div>
+    </div>
+
+    <div id="videoTabPanel" class="tab-panel">
+        <div class="media-box">
+            <strong>解析用動画（テスト後に本実行）</strong>
+            <input type="file" id="videoFile" accept="video/*">
+        </div>
+    </div>
+
+    <!-- プリセットJSON（サーバー選択ロード & ローカル出力/読込） -->
+    <div class="preset-box">
+        <strong>プリセットJSON（サーバー選択 / ローカル出力・読込）</strong>
+        <div class="preset-row">
+            <select id="serverPresetSelect">
+                <option value="">-- サーバーのプリセットを選択 --</option>
+            </select>
+            <button type="button" id="loadServerPresetBtn" class="preset-server-btn">サーバーからロード</button>
+            <button type="button" id="refreshServerPresetBtn" class="preset-refresh-btn">一覧更新</button>
+        </div>
+        <div class="preset-row">
+            <input type="text" id="presetNameInput" placeholder="プリセット名（例: game_hud）">
+            <button type="button" id="exportPresetBtn" class="preset-export-btn">⬇ 現在の範囲をJSON出力</button>
+            <label class="preset-import-label">
+                📂 ローカルJSON読込
+                <input type="file" id="importPresetFile" accept=".json,application/json">
+            </label>
+        </div>
+    </div>
+
+    <!-- メディア表示・範囲選択専用の独立セクション -->
+    <div class="media-workspace" id="leftPanel">
+        <div class="canvas-scroll-area">
+            <div class="canvas-container" id="canvasContainer">
+                <img id="imagePreview" alt="テスト画像プレビュー">
+                <video id="videoPreview" playsinline></video>
+                <canvas id="roiCanvas"></canvas>
+            </div>
+        </div>
+
+        <!-- 動画用カスタム再生コントロール（video本体はクリック不可） -->
+        <div id="videoControlsBar" class="video-controls-bar">
+            <button type="button" id="playPauseBtn" class="ctrl-btn">▶ 再生</button>
+            <input type="range" id="seekBar" class="seek-bar" min="0" max="100" step="0.1" value="0">
+            <span id="timeDisplay" class="time-display">0.0s / 0.0s</span>
+        </div>
+
+        <p id="mediaInfo" class="media-info"></p>
+        <p id="modeStatus" class="mode-status">現在の状態: 【領域選択モード（常時ON）】</p>
+    </div>
+
+    <!-- 操作・ROI登録一覧専用の独立セクション -->
+    <div class="controls-workspace drawer-panel" id="rightPanel">
+        <div class="control-group">
+            <div>
+                <label>新規追加時の種類:</label>
+              </div>
+            <div id="typePanel" class="type-options">
+                <label class="type-text">
+                    <input type="radio" name="roiType" value="text" checked> 赤: 日本語・テキスト (text)
+                </label>
+                <label class="type-digits">
+                    <input type="radio" name="roiType" value="digits"> 緑: 英字・数字専用 (digits)
+                </label>
+                <label class="type-count">
+                    <input type="radio" name="roiType" value="count"> 青: カウント (count)
+                </label>
+                <label class="type-template">
+                    <input type="radio" name="roiType" value="template"> 紫: テンプレート (template)
+                </label>
+            </div>
+        </div>
+
+        <div class="control-group">
+            <label>新規追加時のラベル名:</label>
+            <input type="text" id="labelInput" value="area_1">
+        </div>
+
+        <div class="control-group">
+            <input type="hidden" id="bgColorPicker" value="#ffffff" disabled>
+            <input type="hidden" id="frameColorPicker" value="#0066cc">
+        </div>
+
+        <button type="button" id="testRunBtn" class="test-btn">🧪 OCR実行</button>
+
+        <h4 class="table-heading">登録済み矩形一覧</h4>
+        <div class="table-scroll">
+            <table id="roiTable">
+                <thead>
+                    <tr>
+                        <th>ラベル</th>
+                        <th>種類</th>
+                        <th>背景色</th>
+                        <th>フレーム色</th>
+                        <th>座標 / 比率(%)</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- カウント用アイコン設定モーダル -->
+    <div id="countModal" class="modal-backdrop">
+        <div class="modal-card">
+            <h3 id="countModalTitle">カウント用アイコン設定</h3>
+
+            <div class="control-group">
+                <label>アイコン画像をアップロード、または画面から切り出し:</label>
+                <div class="icon-actions">
+                    <input type="file" id="iconUploadInput" accept="image/*">
+                    <button type="button" id="startIconCropBtn" class="sub-btn">✂ 表示中の画像/動画から切り出し</button>
+                </div>
+                <p id="iconCropStatus" class="hint-text"></p>
+                <img id="iconPreviewImg" class="icon-preview" alt="アイコンプレビュー">
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" id="cancelCountModalBtn" class="cancel-btn">キャンセル</button>
+                <button type="button" id="saveCountModalBtn" class="save-btn">確定</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- テンプレートZIP設定モーダル -->
+    <div id="templateModal" class="modal-backdrop">
+        <div class="modal-card">
+            <h3 id="templateModalTitle">テンプレートZIP設定</h3>
+
+            <div class="control-group">
+                <label>テンプレート画像群を含むZIPファイルをアップロード:</label>
+                <div class="icon-actions">
+                    <input type="file" id="templateZipInput" accept=".zip,application/zip">
+                </div>
+                <p id="templateZipStatus" class="hint-text"></p>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" id="cancelTemplateModalBtn" class="cancel-btn">キャンセル</button>
+                <button type="button" id="saveTemplateModalBtn" class="save-btn">確定</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 候補リスト（.txt）設定モーダル -->
+    <div id="candidateModal" class="modal-backdrop">
+        <div class="modal-card">
+            <h3 id="candidateModalTitle">候補リスト（.txt）設定</h3>
+
+            <div class="control-group">
+                <label>候補リストファイル（1行1候補・空行は無視）をアップロード:</label>
+                <div class="icon-actions">
+                    <input type="file" id="candidateTxtInput" accept=".txt,text/plain">
+                </div>
+                <p id="candidateTxtStatus" class="hint-text"></p>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" id="cancelCandidateModalBtn" class="cancel-btn">キャンセル</button>
+                <button type="button" id="saveCandidateModalBtn" class="save-btn">確定</button>
+            </div>
+        </div>
+    </div>
+
+    <h3>実行結果 / スプレッドシート編集・共有</h3>
+    <div id="result" class="result-sheet-container">ここに結果が表示されます。</div>
+
+    <script src="/static/roi_state.js"></script>
+    <script src="/static/roi_table.js"></script>
+    <script src="/static/media_player.js"></script>
+    <script src="/static/result_grid.js"></script>
+</body>
+</html>

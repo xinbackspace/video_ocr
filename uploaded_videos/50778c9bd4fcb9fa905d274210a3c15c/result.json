@@ -1,0 +1,1010 @@
+[
+    {
+        "frame_idx": 8,
+        "timestamp_sec": 0.13,
+        "data": {
+            "名前": "セナ",
+            "ポジション": "STRIKER",
+            "星": 5,
+            "固有": 2,
+            "Lv": "Lv.90",
+            "EX": "MAX",
+            "NS": "MAX",
+            "PS": "MAX",
+            "SS": "MAX",
+            "装備1": "T9",
+            "装備2": "T9",
+            "装備3": "T10",
+            "愛用品": "T2",
+            "体力WB": "",
+            "攻撃WB": "Lv.25",
+            "治癒WB": "",
+            "絆": "40"
+        },
+        "details": {
+            "名前": {
+                "value": "セナ",
+                "confidence": 50,
+                "low_confidence": true,
+                "crop_file": "f8_t0.13s_text_1_raw.png",
+                "processed_file": "f8_t0.13s_text_1_bg.png"
+            },
+            "ポジション": {
+                "value": "STRIKER",
+                "confidence": 95,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_digits_2_raw.png",
+                "processed_file": "f8_t0.13s_digits_2_bg.png"
+            },
+            "星": {
+                "value": 5,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_count_3_raw.png",
+                "processed_file": "f8_t0.13s_count_3_bg.png"
+            },
+            "固有": {
+                "value": 2,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_count_4_raw.png",
+                "processed_file": "f8_t0.13s_count_4_bg.png"
+            },
+            "Lv": {
+                "value": "Lv.90",
+                "confidence": 87,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_digits_Lv_raw.png",
+                "processed_file": "f8_t0.13s_digits_Lv_bg.png"
+            },
+            "EX": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_digits_EX_raw.png",
+                "processed_file": "f8_t0.13s_digits_EX_bg.png"
+            },
+            "NS": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_digits_NS_raw.png",
+                "processed_file": "f8_t0.13s_digits_NS_bg.png"
+            },
+            "PS": {
+                "value": "MAX",
+                "confidence": 80,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_digits_PS_raw.png",
+                "processed_file": "f8_t0.13s_digits_PS_bg.png"
+            },
+            "SS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_digits_SS_raw.png",
+                "processed_file": "f8_t0.13s_digits_SS_bg.png"
+            },
+            "装備1": {
+                "value": "T9",
+                "confidence": 75.95,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_template_1_raw.png",
+                "processed_file": "f8_t0.13s_template_1_bg.png"
+            },
+            "装備2": {
+                "value": "T9",
+                "confidence": 75.45,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_template_2_raw.png",
+                "processed_file": "f8_t0.13s_template_2_bg.png"
+            },
+            "装備3": {
+                "value": "T10",
+                "confidence": 76.77,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_template_3_raw.png",
+                "processed_file": "f8_t0.13s_template_3_bg.png"
+            },
+            "愛用品": {
+                "value": "T2",
+                "confidence": 78.02,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_template_13_raw.png",
+                "processed_file": "f8_t0.13s_template_13_bg.png"
+            },
+            "体力WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f8_t0.13s_digits_WB_raw.png",
+                "processed_file": "f8_t0.13s_digits_WB_bg.png"
+            },
+            "攻撃WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f8_t0.13s_digits_WB_raw.png",
+                "processed_file": "f8_t0.13s_digits_WB_bg.png"
+            },
+            "治癒WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f8_t0.13s_digits_WB_raw.png",
+                "processed_file": "f8_t0.13s_digits_WB_bg.png"
+            },
+            "絆": {
+                "value": "40",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f8_t0.13s_digits_17_raw.png",
+                "processed_file": "f8_t0.13s_digits_17_bg.png"
+            }
+        }
+    },
+    {
+        "frame_idx": 22,
+        "timestamp_sec": 0.37,
+        "data": {
+            "名前": "ヒナ（ドレス）",
+            "ポジション": "STRIKER",
+            "星": 5,
+            "固有": 4,
+            "Lv": "Lv.90",
+            "EX": "MAX",
+            "NS": "MAX",
+            "PS": "MAX",
+            "SS": "MAX",
+            "装備1": "T10",
+            "装備2": "T10",
+            "装備3": "T10",
+            "愛用品": null,
+            "体力WB": "",
+            "攻撃WB": "Lv.25",
+            "治癒WB": "",
+            "絆": "40"
+        },
+        "details": {
+            "名前": {
+                "value": "ヒナ（ドレス）",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_text_1_raw.png",
+                "processed_file": "f22_t0.37s_text_1_bg.png"
+            },
+            "ポジション": {
+                "value": "STRIKER",
+                "confidence": 95,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_digits_2_raw.png",
+                "processed_file": "f22_t0.37s_digits_2_bg.png"
+            },
+            "星": {
+                "value": 5,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_count_3_raw.png",
+                "processed_file": "f22_t0.37s_count_3_bg.png"
+            },
+            "固有": {
+                "value": 4,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_count_4_raw.png",
+                "processed_file": "f22_t0.37s_count_4_bg.png"
+            },
+            "Lv": {
+                "value": "Lv.90",
+                "confidence": 87,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_digits_Lv_raw.png",
+                "processed_file": "f22_t0.37s_digits_Lv_bg.png"
+            },
+            "EX": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_digits_EX_raw.png",
+                "processed_file": "f22_t0.37s_digits_EX_bg.png"
+            },
+            "NS": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_digits_NS_raw.png",
+                "processed_file": "f22_t0.37s_digits_NS_bg.png"
+            },
+            "PS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_digits_PS_raw.png",
+                "processed_file": "f22_t0.37s_digits_PS_bg.png"
+            },
+            "SS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_digits_SS_raw.png",
+                "processed_file": "f22_t0.37s_digits_SS_bg.png"
+            },
+            "装備1": {
+                "value": "T10",
+                "confidence": 79.11,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_template_1_raw.png",
+                "processed_file": "f22_t0.37s_template_1_bg.png"
+            },
+            "装備2": {
+                "value": "T10",
+                "confidence": 79.68,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_template_2_raw.png",
+                "processed_file": "f22_t0.37s_template_2_bg.png"
+            },
+            "装備3": {
+                "value": "T10",
+                "confidence": 77.08,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_template_3_raw.png",
+                "processed_file": "f22_t0.37s_template_3_bg.png"
+            },
+            "愛用品": {
+                "value": null,
+                "confidence": 35.06,
+                "low_confidence": true,
+                "crop_file": "f22_t0.37s_template_13_raw.png",
+                "processed_file": "f22_t0.37s_template_13_bg.png"
+            },
+            "体力WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f22_t0.37s_digits_WB_raw.png",
+                "processed_file": "f22_t0.37s_digits_WB_bg.png"
+            },
+            "攻撃WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f22_t0.37s_digits_WB_raw.png",
+                "processed_file": "f22_t0.37s_digits_WB_bg.png"
+            },
+            "治癒WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f22_t0.37s_digits_WB_raw.png",
+                "processed_file": "f22_t0.37s_digits_WB_bg.png"
+            },
+            "絆": {
+                "value": "40",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f22_t0.37s_digits_17_raw.png",
+                "processed_file": "f22_t0.37s_digits_17_bg.png"
+            }
+        }
+    },
+    {
+        "frame_idx": 150,
+        "timestamp_sec": 2.5,
+        "data": {
+            "名前": "セイア（水着）",
+            "ポジション": "STRIKER",
+            "星": 5,
+            "固有": 2,
+            "Lv": "Lv.90",
+            "EX": "MAX",
+            "NS": "MAX",
+            "PS": "MAX",
+            "SS": "MAX",
+            "装備1": "T5",
+            "装備2": "T10",
+            "装備3": "T10",
+            "愛用品": null,
+            "体力WB": "Lv.25",
+            "攻撃WB": "",
+            "治癒WB": "Lv.25",
+            "絆": "39"
+        },
+        "details": {
+            "名前": {
+                "value": "セイア（水着）",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_text_1_raw.png",
+                "processed_file": "f150_t2.5s_text_1_bg.png"
+            },
+            "ポジション": {
+                "value": "STRIKER",
+                "confidence": 95,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_digits_2_raw.png",
+                "processed_file": "f150_t2.5s_digits_2_bg.png"
+            },
+            "星": {
+                "value": 5,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_count_3_raw.png",
+                "processed_file": "f150_t2.5s_count_3_bg.png"
+            },
+            "固有": {
+                "value": 2,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_count_4_raw.png",
+                "processed_file": "f150_t2.5s_count_4_bg.png"
+            },
+            "Lv": {
+                "value": "Lv.90",
+                "confidence": 84,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_digits_Lv_raw.png",
+                "processed_file": "f150_t2.5s_digits_Lv_bg.png"
+            },
+            "EX": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_digits_EX_raw.png",
+                "processed_file": "f150_t2.5s_digits_EX_bg.png"
+            },
+            "NS": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_digits_NS_raw.png",
+                "processed_file": "f150_t2.5s_digits_NS_bg.png"
+            },
+            "PS": {
+                "value": "MAX",
+                "confidence": 80,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_digits_PS_raw.png",
+                "processed_file": "f150_t2.5s_digits_PS_bg.png"
+            },
+            "SS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_digits_SS_raw.png",
+                "processed_file": "f150_t2.5s_digits_SS_bg.png"
+            },
+            "装備1": {
+                "value": "T5",
+                "confidence": 78.35,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_template_1_raw.png",
+                "processed_file": "f150_t2.5s_template_1_bg.png"
+            },
+            "装備2": {
+                "value": "T10",
+                "confidence": 80.21,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_template_2_raw.png",
+                "processed_file": "f150_t2.5s_template_2_bg.png"
+            },
+            "装備3": {
+                "value": "T10",
+                "confidence": 78.75,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_template_3_raw.png",
+                "processed_file": "f150_t2.5s_template_3_bg.png"
+            },
+            "愛用品": {
+                "value": null,
+                "confidence": 35.09,
+                "low_confidence": true,
+                "crop_file": "f150_t2.5s_template_13_raw.png",
+                "processed_file": "f150_t2.5s_template_13_bg.png"
+            },
+            "体力WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f150_t2.5s_digits_WB_raw.png",
+                "processed_file": "f150_t2.5s_digits_WB_bg.png"
+            },
+            "攻撃WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f150_t2.5s_digits_WB_raw.png",
+                "processed_file": "f150_t2.5s_digits_WB_bg.png"
+            },
+            "治癒WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f150_t2.5s_digits_WB_raw.png",
+                "processed_file": "f150_t2.5s_digits_WB_bg.png"
+            },
+            "絆": {
+                "value": "39",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f150_t2.5s_digits_17_raw.png",
+                "processed_file": "f150_t2.5s_digits_17_bg.png"
+            }
+        }
+    },
+    {
+        "frame_idx": 198,
+        "timestamp_sec": 3.3,
+        "data": {
+            "名前": "ネル（制服）",
+            "ポジション": "STRIKER",
+            "星": 5,
+            "固有": 4,
+            "Lv": "Lv.90",
+            "EX": "MAX",
+            "NS": "MAX",
+            "PS": "MAX",
+            "SS": "MAX",
+            "装備1": "T10",
+            "装備2": "T10",
+            "装備3": "T10",
+            "愛用品": null,
+            "体力WB": "Lv.25",
+            "攻撃WB": "Lv.25",
+            "治癒WB": "",
+            "絆": "39"
+        },
+        "details": {
+            "名前": {
+                "value": "ネル（制服）",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_text_1_raw.png",
+                "processed_file": "f198_t3.3s_text_1_bg.png"
+            },
+            "ポジション": {
+                "value": "STRIKER",
+                "confidence": 95,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_digits_2_raw.png",
+                "processed_file": "f198_t3.3s_digits_2_bg.png"
+            },
+            "星": {
+                "value": 5,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_count_3_raw.png",
+                "processed_file": "f198_t3.3s_count_3_bg.png"
+            },
+            "固有": {
+                "value": 4,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_count_4_raw.png",
+                "processed_file": "f198_t3.3s_count_4_bg.png"
+            },
+            "Lv": {
+                "value": "Lv.90",
+                "confidence": 87,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_digits_Lv_raw.png",
+                "processed_file": "f198_t3.3s_digits_Lv_bg.png"
+            },
+            "EX": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_digits_EX_raw.png",
+                "processed_file": "f198_t3.3s_digits_EX_bg.png"
+            },
+            "NS": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_digits_NS_raw.png",
+                "processed_file": "f198_t3.3s_digits_NS_bg.png"
+            },
+            "PS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_digits_PS_raw.png",
+                "processed_file": "f198_t3.3s_digits_PS_bg.png"
+            },
+            "SS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_digits_SS_raw.png",
+                "processed_file": "f198_t3.3s_digits_SS_bg.png"
+            },
+            "装備1": {
+                "value": "T10",
+                "confidence": 79.74,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_template_1_raw.png",
+                "processed_file": "f198_t3.3s_template_1_bg.png"
+            },
+            "装備2": {
+                "value": "T10",
+                "confidence": 78.57,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_template_2_raw.png",
+                "processed_file": "f198_t3.3s_template_2_bg.png"
+            },
+            "装備3": {
+                "value": "T10",
+                "confidence": 77.46,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_template_3_raw.png",
+                "processed_file": "f198_t3.3s_template_3_bg.png"
+            },
+            "愛用品": {
+                "value": null,
+                "confidence": 35.09,
+                "low_confidence": true,
+                "crop_file": "f198_t3.3s_template_13_raw.png",
+                "processed_file": "f198_t3.3s_template_13_bg.png"
+            },
+            "体力WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f198_t3.3s_digits_WB_raw.png",
+                "processed_file": "f198_t3.3s_digits_WB_bg.png"
+            },
+            "攻撃WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f198_t3.3s_digits_WB_raw.png",
+                "processed_file": "f198_t3.3s_digits_WB_bg.png"
+            },
+            "治癒WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f198_t3.3s_digits_WB_raw.png",
+                "processed_file": "f198_t3.3s_digits_WB_bg.png"
+            },
+            "絆": {
+                "value": "39",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f198_t3.3s_digits_17_raw.png",
+                "processed_file": "f198_t3.3s_digits_17_bg.png"
+            }
+        }
+    },
+    {
+        "frame_idx": 238,
+        "timestamp_sec": 3.97,
+        "data": {
+            "名前": "ヒマリ",
+            "ポジション": "SPECIAL",
+            "星": 5,
+            "固有": 2,
+            "Lv": "Lv.90",
+            "EX": "MAX",
+            "NS": "Lv.4",
+            "PS": "Lv.7",
+            "SS": "MAX",
+            "装備1": "T10",
+            "装備2": "T8",
+            "装備3": "T8",
+            "愛用品": null,
+            "体力WB": "",
+            "攻撃WB": "Lv.15",
+            "治癒WB": "",
+            "絆": "38"
+        },
+        "details": {
+            "名前": {
+                "value": "ヒマリ",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_text_1_raw.png",
+                "processed_file": "f238_t3.97s_text_1_bg.png"
+            },
+            "ポジション": {
+                "value": "SPECIAL",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_2_raw.png",
+                "processed_file": "f238_t3.97s_digits_2_bg.png"
+            },
+            "星": {
+                "value": 5,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_count_3_raw.png",
+                "processed_file": "f238_t3.97s_count_3_bg.png"
+            },
+            "固有": {
+                "value": 2,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_count_4_raw.png",
+                "processed_file": "f238_t3.97s_count_4_bg.png"
+            },
+            "Lv": {
+                "value": "Lv.90",
+                "confidence": 84,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_Lv_raw.png",
+                "processed_file": "f238_t3.97s_digits_Lv_bg.png"
+            },
+            "EX": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_EX_raw.png",
+                "processed_file": "f238_t3.97s_digits_EX_bg.png"
+            },
+            "NS": {
+                "value": "Lv.4",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_NS_raw.png",
+                "processed_file": "f238_t3.97s_digits_NS_bg.png"
+            },
+            "PS": {
+                "value": "Lv.7",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_PS_raw.png",
+                "processed_file": "f238_t3.97s_digits_PS_bg.png"
+            },
+            "SS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_SS_raw.png",
+                "processed_file": "f238_t3.97s_digits_SS_bg.png"
+            },
+            "装備1": {
+                "value": "T10",
+                "confidence": 78.95,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_template_1_raw.png",
+                "processed_file": "f238_t3.97s_template_1_bg.png"
+            },
+            "装備2": {
+                "value": "T8",
+                "confidence": 81.21,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_template_2_raw.png",
+                "processed_file": "f238_t3.97s_template_2_bg.png"
+            },
+            "装備3": {
+                "value": "T8",
+                "confidence": 80.93,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_template_3_raw.png",
+                "processed_file": "f238_t3.97s_template_3_bg.png"
+            },
+            "愛用品": {
+                "value": null,
+                "confidence": 31.01,
+                "low_confidence": true,
+                "crop_file": "f238_t3.97s_template_13_raw.png",
+                "processed_file": "f238_t3.97s_template_13_bg.png"
+            },
+            "体力WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f238_t3.97s_digits_WB_raw.png",
+                "processed_file": "f238_t3.97s_digits_WB_bg.png"
+            },
+            "攻撃WB": {
+                "value": "Lv.15",
+                "confidence": 95,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_WB_raw.png",
+                "processed_file": "f238_t3.97s_digits_WB_bg.png"
+            },
+            "治癒WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f238_t3.97s_digits_WB_raw.png",
+                "processed_file": "f238_t3.97s_digits_WB_bg.png"
+            },
+            "絆": {
+                "value": "38",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f238_t3.97s_digits_17_raw.png",
+                "processed_file": "f238_t3.97s_digits_17_bg.png"
+            }
+        }
+    },
+    {
+        "frame_idx": 282,
+        "timestamp_sec": 4.7,
+        "data": {
+            "名前": "シロコ（水着）",
+            "ポジション": "SPECIAL",
+            "星": 5,
+            "固有": 4,
+            "Lv": "Lv.90",
+            "EX": "MAX",
+            "NS": "MAX",
+            "PS": "MAX",
+            "SS": "MAX",
+            "装備1": "T10",
+            "装備2": "T10",
+            "装備3": "T10",
+            "愛用品": null,
+            "体力WB": "",
+            "攻撃WB": "Lv.25",
+            "治癒WB": "Lv.10",
+            "絆": "36"
+        },
+        "details": {
+            "名前": {
+                "value": "シロコ（水着）",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_text_1_raw.png",
+                "processed_file": "f282_t4.7s_text_1_bg.png"
+            },
+            "ポジション": {
+                "value": "SPECIAL",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_2_raw.png",
+                "processed_file": "f282_t4.7s_digits_2_bg.png"
+            },
+            "星": {
+                "value": 5,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_count_3_raw.png",
+                "processed_file": "f282_t4.7s_count_3_bg.png"
+            },
+            "固有": {
+                "value": 4,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_count_4_raw.png",
+                "processed_file": "f282_t4.7s_count_4_bg.png"
+            },
+            "Lv": {
+                "value": "Lv.90",
+                "confidence": 87,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_Lv_raw.png",
+                "processed_file": "f282_t4.7s_digits_Lv_bg.png"
+            },
+            "EX": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_EX_raw.png",
+                "processed_file": "f282_t4.7s_digits_EX_bg.png"
+            },
+            "NS": {
+                "value": "MAX",
+                "confidence": 66.67,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_NS_raw.png",
+                "processed_file": "f282_t4.7s_digits_NS_bg.png"
+            },
+            "PS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_PS_raw.png",
+                "processed_file": "f282_t4.7s_digits_PS_bg.png"
+            },
+            "SS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_SS_raw.png",
+                "processed_file": "f282_t4.7s_digits_SS_bg.png"
+            },
+            "装備1": {
+                "value": "T10",
+                "confidence": 79.19,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_template_1_raw.png",
+                "processed_file": "f282_t4.7s_template_1_bg.png"
+            },
+            "装備2": {
+                "value": "T10",
+                "confidence": 78.17,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_template_2_raw.png",
+                "processed_file": "f282_t4.7s_template_2_bg.png"
+            },
+            "装備3": {
+                "value": "T10",
+                "confidence": 76.85,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_template_3_raw.png",
+                "processed_file": "f282_t4.7s_template_3_bg.png"
+            },
+            "愛用品": {
+                "value": null,
+                "confidence": 22.92,
+                "low_confidence": true,
+                "crop_file": "f282_t4.7s_template_13_raw.png",
+                "processed_file": "f282_t4.7s_template_13_bg.png"
+            },
+            "体力WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f282_t4.7s_digits_WB_raw.png",
+                "processed_file": "f282_t4.7s_digits_WB_bg.png"
+            },
+            "攻撃WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f282_t4.7s_digits_WB_raw.png",
+                "processed_file": "f282_t4.7s_digits_WB_bg.png"
+            },
+            "治癒WB": {
+                "value": "Lv.10",
+                "confidence": 95,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_WB_raw.png",
+                "processed_file": "f282_t4.7s_digits_WB_bg.png"
+            },
+            "絆": {
+                "value": "36",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f282_t4.7s_digits_17_raw.png",
+                "processed_file": "f282_t4.7s_digits_17_bg.png"
+            }
+        }
+    },
+    {
+        "frame_idx": 330,
+        "timestamp_sec": 5.5,
+        "data": {
+            "名前": "カエデ",
+            "ポジション": "SPECIAL",
+            "星": 5,
+            "固有": 3,
+            "Lv": "Lv.90",
+            "EX": "MAX",
+            "NS": "Lv.4",
+            "PS": "Lv.7",
+            "SS": "MAX",
+            "装備1": "T10",
+            "装備2": "T10",
+            "装備3": "T9",
+            "愛用品": "T2",
+            "体力WB": "Lv.15",
+            "攻撃WB": "",
+            "治癒WB": "Lv.25",
+            "絆": "35"
+        },
+        "details": {
+            "名前": {
+                "value": "カエデ",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_text_1_raw.png",
+                "processed_file": "f330_t5.5s_text_1_bg.png"
+            },
+            "ポジション": {
+                "value": "SPECIAL",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_2_raw.png",
+                "processed_file": "f330_t5.5s_digits_2_bg.png"
+            },
+            "星": {
+                "value": 5,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_count_3_raw.png",
+                "processed_file": "f330_t5.5s_count_3_bg.png"
+            },
+            "固有": {
+                "value": 3,
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_count_4_raw.png",
+                "processed_file": "f330_t5.5s_count_4_bg.png"
+            },
+            "Lv": {
+                "value": "Lv.90",
+                "confidence": 88,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_Lv_raw.png",
+                "processed_file": "f330_t5.5s_digits_Lv_bg.png"
+            },
+            "EX": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_EX_raw.png",
+                "processed_file": "f330_t5.5s_digits_EX_bg.png"
+            },
+            "NS": {
+                "value": "Lv.4",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_NS_raw.png",
+                "processed_file": "f330_t5.5s_digits_NS_bg.png"
+            },
+            "PS": {
+                "value": "Lv.7",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_PS_raw.png",
+                "processed_file": "f330_t5.5s_digits_PS_bg.png"
+            },
+            "SS": {
+                "value": "MAX",
+                "confidence": 100,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_SS_raw.png",
+                "processed_file": "f330_t5.5s_digits_SS_bg.png"
+            },
+            "装備1": {
+                "value": "T10",
+                "confidence": 78.52,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_template_1_raw.png",
+                "processed_file": "f330_t5.5s_template_1_bg.png"
+            },
+            "装備2": {
+                "value": "T10",
+                "confidence": 78.1,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_template_2_raw.png",
+                "processed_file": "f330_t5.5s_template_2_bg.png"
+            },
+            "装備3": {
+                "value": "T9",
+                "confidence": 75.85,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_template_3_raw.png",
+                "processed_file": "f330_t5.5s_template_3_bg.png"
+            },
+            "愛用品": {
+                "value": "T2",
+                "confidence": 79.2,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_template_13_raw.png",
+                "processed_file": "f330_t5.5s_template_13_bg.png"
+            },
+            "体力WB": {
+                "value": "Lv.15",
+                "confidence": 95,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_WB_raw.png",
+                "processed_file": "f330_t5.5s_digits_WB_bg.png"
+            },
+            "攻撃WB": {
+                "value": "",
+                "confidence": 0,
+                "low_confidence": true,
+                "crop_file": "f330_t5.5s_digits_WB_raw.png",
+                "processed_file": "f330_t5.5s_digits_WB_bg.png"
+            },
+            "治癒WB": {
+                "value": "Lv.25",
+                "confidence": 80,
+                "low_confidence": true,
+                "crop_file": "f330_t5.5s_digits_WB_raw.png",
+                "processed_file": "f330_t5.5s_digits_WB_bg.png"
+            },
+            "絆": {
+                "value": "35",
+                "confidence": 96,
+                "low_confidence": false,
+                "crop_file": "f330_t5.5s_digits_17_raw.png",
+                "processed_file": "f330_t5.5s_digits_17_bg.png"
+            }
+        }
+    }
+]

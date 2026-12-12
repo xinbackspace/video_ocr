@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic
+opencv-python-headless
+numpy
+pytesseract
